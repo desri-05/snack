@@ -1,0 +1,529 @@
+LAPORAN KERJA PRAKTIK
+ 
+ANALISIS SISTEM INFORMASI PENGGUNAAN APLIKASI WEB SIPMA DALAM PENGELOLAAN DATA CALON PENERIMA KIP DI MADRASAH IBTIDAIYAH SWASTA MADARIKUL HUDA CIMAUNG
+
+Diajukan Guna untuk Memenuhi Salah Satu Syarat Sidang Kerja Praktik
+
+DI SUSUN OLEH  SRI SUKMAWATI
+NIM. IF2022004
+
+
+
+
+
+
+
+PROGRAM STUDI TEKNIK INFORMATIKA
+SEKOLAH TINGGI TEKNOLOGI PRATAMA ADI BANDUNG
+2026
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+LAPORAN KERJA PRAKTIK 
+
+ANALISIS SISTEM INFORMASI PENGGUNAAN APLIKASI WEB SIPMA DALAM PENGELOLAAN DATA CALON PENERIMA KIP DI MADRASAH IBTIDAIYAH MADARIKUL HUDA CIMAUNG
+
+Diajukan Guna untuk Memenuhi Salah Satu Syarat Sidang Kerja Praktik 
+
+DI SUSUN OLEH : SRI SUKMAWATI
+NIM. IF2022004 
+
+
+
+
+
+
+
+
+PROGRAM STUDI TEKNIK INFORMATIKA
+SEKOLAH TINGGI TEKNOLGI PRATAMA ADI BANDUNG
+2026
+LEMBAR PENGESAHAN EKSTERN
+
+Judul laporan : Analisis Sistem Informasi Penggunaan Aplikasi Web Sipma Dalam Pengelolaan Data Calon Penerima KIP di Madrasah Ibtidaiyah Madarikul Huda Cimaung
+Tanggal : Senin, 06 Oktober s/d Sabtu, 06 Desember 2025
+Nama : Sri Sukmawati
+NIM : IF2022004
+
+Lembar pengesahan ini di sah kan di …. Pada tanggal … oleh …
+
+Pembimbing Tempat kerja
+
+
+
+
+…………
+NIP.
+Kepala Sekolah MIS Madarikul Huda
+
+
+
+…………
+NIP.
+
+
+
+
+
+
+
+LEMBAR PENGESAHAN INTERN
+
+Judul laporan : Analisis Sistem Informasi Penggunaan Aplikasi Web Sipma Dalam Pengelolaan Data Calon Penerima KIP di Madrasah Ibtidaiyah Madarikul Huda Cimaung
+Tanggal : Senin, 06 Oktober s/d Sabtu, 06 Desember 2025
+Nama : Sri Sukmawati
+NIM : IF2022004
+
+Lembar pengesahan ini di sah kan di …. Pada tanggal … oleh …
+
+
+Dosen Penguji 1
+
+
+
+………
+NIP.
+Dosen Penguji 2
+
+
+
+………
+NIP.
+
+Dosen Pembimbing
+
+
+
+…………
+NIP.
+
+Kaprodi Teknik Informatika
+
+
+
+…………
+NIP.
+
+
+
+
+
+ABSTRAK
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+KATA PENGANTAR
+
+Assalamu’alaikum Wr. Wb.
+Alhamdulillah puji dan syukur kehadirat Allah SWT. yang telah melimpahkan berkah, rahmat, hidayah dan petunjuk-Nya. sehingga penulis dapat menyelesaikan laporan kerja praktik ini. Sholawat serta Salam semoga tetap tercurah limpah kan kepada junjunan kita Rasululah Muhammad SAW. yang telah membawa manusia dari alam kegelapan kepada alam yang terang menerang yang penuh ilmu pengetahuan seperti saat sekarang ini. 
+Penyusunan laporan kerja praktik ini di selesaikan guna melengkapi tugas salah satu mata kuliah kerja praktik. Adapun judul laporan ini adalah “Analisis Sistem Informasi Penggunaan Aplikasi Web SIPMA dalam Pengelolaan Data Calon Penerima KIP di Madrasah Ibtidaiyah Madarikul Huda Cimaung” Selanjutnya, pada kesempatan ini penulis ingin menyampaikan rasa ucapan terimakasih yang sebesar-besarnya kepada semua pihak yang telah membimbing dan mendukung penulis dalam penyelesaian laporan kerja praktik ini.
+Dengan segala kemurahan hati, penulis mengucapkan banyak terima kasih kepada :
+Allah SWT yang telah memberikan kekuatan dan kesabaran yang sangat besar bagi penulis untuk menyelesaikan skripsi ini, tanpa bantuan-Nya penulis tidak akan mempunyai kekuatan untuk terus berusaha menyelesaikan skripsi ini.
+Orang tua penulis tercinta, Bapak Dedi Hendriana Dan Ibu Rita Risanti, yang senantiasa tulus memberikan motivasi, do’a, kasih sayang, keikhlasan, kesabaran juga pengorbanan dan perhatian yang tak henti hentinya mengalir untuk penulis dan juga memberikan dukungan penulis baik dari segi materi dan moral dalam memfasilitasi segala kebutuhan perkuliahan sehingga penulis termotivasi untuk menyelesaikan skripsi ini dengan sebaik-baiknya. 
+Kepada Bapak Koko Karsa, S.T., M.Kom. Selaku Ketua Program Studi Jurusan Teknik Informatika yang selalu Memberikan semangat dan motivasi kepada penulis.
+Kepada Bapak Dr. Ir. H. A. Supriadi Adung., M.T. Selaku Dosen Pengampu Mata Kuliah Kerja Praktik yang telah Memberikan ilmu dan tata cara penulisan laporan kerja praktik ini
+Kepada Bapak. ….. Sebagai Dosen Pembimbing Lapangan yang dengan sabar selalu mengarahkan penulis dalam penyusunan laporan ini.
+Kepada Bapak Mumuh Muhyan S.Pd.I Selaku Pembimbing di tempat kerja yang telah Memberikan kesempatan kepada penulis untuk melakukan kerja praktik di madrasah tersebut.
+Kepada Kakak dan Adik penulis tercinta, terimakasih selalu mensupport dan mendoakan penulis dalam menyelesaikan laporan kerja praktik ini, tidak lupa kepada keponakan penulis yang di sayangi, terimakasih selalu menjadi alasan penulis tersenyum di saat riuhnya badai menghampiri penulis dalam menyelesaikan laporan kerja praktik ini.
+Kepada rekan kerja penulis, terimakasih karena kalian senantiasa Memberikan dorongan yang kuat kepada penulis  untuk tidak menyerah selama pelaksanaan kerja praktik dan penyusunan laporan KP ini.
+Kepada calon pendamping penulis yang sekarang masih belum bisa penulis sebutkan nama nya terimakasih karena selalu menjadi Support System penulis dan menjadi alasan penulis untuk segera menyelesaikan laporan kerja praktik ini.
+Dan terakhir tidak lupa juga penulis ucapkan terima kasih kepada diri sendiri karena selalu terus berusaha dan tidak menyerah dalam menyelesaikan penulisan laporan ini dan melewati berbagai macam rasa lelah serta rasa malas yang selalu timbul dalam menyelesaikan penulisan laporan ini.
+Penulis menyadari bahwa laporan ini jauh dari kata sempurna, oleh karena itu kritik dan saran dari berbagai pihak sangat penulis harapkan demi kebaikan kedepannya dan semoga hasil dari kerja praktik juga penyusunan laporan ini dapat bermanfaat bagi penulis, instansi dan berbagai pihak yang membaca laporan ini.
+Wassalamu’alaikum Warahmatullahi Wabarakatuh. 
+
+
+Bandung, 2026
+
+
+
+Penulis
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+DAFTAR ISI
+
+LEMBAR PENGESAHAN INTERN
+LEMBAR PENGESAHAN EKSTERN
+ABSTRAKi
+KATA PENGANTARii
+DAFTAR ISIv
+DAFTAR TABELvii
+DAFTAR GAMBARviii
+BAB I1
+PENDAHULUAN1
+1.1Latar Belakang1
+1.2Rumusan masalah2
+1.3Tujuan Penelitian Kerja Praktik2
+1.4Batasan – Batasan3
+1.5Manfaat Penelitian3
+1.6Sistematika Penulisan4
+BAB II5
+TINJAUAN PUSTAKA5
+2.1 Konsep Sistem Informasi5
+2.1.15
+2.1.25
+2.2 Sistem Informasi Manajemen Pendidikan5
+2.3 Program Kartu Indonesia Pintar (KIP)5
+2.4 Pengelolaan Data Siswa5
+2.5 Studi Terkait dan Kerangka Pemikiran5
+BAB III6
+TINJAUAN UMUM MADRASAH6
+3.1 Sejarah dan Profil Madrasah Ibtidaiyah Madarikul Huda6
+3.2 Struktur Organisasi Madrasah6
+3.2.1 Tugas Pokok Kepala Sekolah, Staff Administrasi dan Guru6
+3.4 Fungsi dan Peranan Madrasah dalam Program KIP6
+BAB IV7
+PELAKSANAAN KERJA PRAKTIK7
+4.1 Deskripsi Lingkungan Kerja Praktek7
+4.2 Uraian Tugas dan Aktivitas Selama Kerja Praktek7
+4.3 Dokumentasi Proses Pengelolaan Data Siswa untuk pencairan KIP7
+4.4 Masalah dan Kendala yang Dihadapi7
+4.5 Upaya Penyelesaian atau Solusi yang Diterapkan7
+BAB V8
+PENUTUP8
+5.1 Kesimpulan8
+5.2 Saran8
+DAFTAR PUSTAKA9
+LAMPIRAN – LAMPIRAN11
+
+
+
+
+
+
+
+
+
+
+DAFTAR TABEL
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+DAFTAR GAMBAR
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+BAB I
+PENDAHULUAN
+
+Latar Belakang
+Pemerintah memperkenalkan Program Kartu Indonesia Pintar (KIP) sebagai langkah strategis untuk memperluas peluang dan mutu pendidikan dasar, dengan memberikan bantuan dana langsung kepada siswa dari rumah tangga yang berpenghasilan rendah, seperti yang tercatat dalam laporan Kementerian Pendidikan dan Kebudayaan tahun 2022 [sumber: https://pip.kemendikdasmen.go.id/]. Sebelumnya dalam proses memilih calon penerima bantuan ini masih sering dilakukan secara manual oleh guru kelas, dengan cara mengumpulkan data tentang keluarga siswa, seperti penghasilan dan kondisi keuangan. Namun, pendekatan ini tidak hanya menyita banyak waktu, tapi juga rentan terhadap kesalahan pencatatan, pengulangan informasi, dan kekurangan kejujuran dalam menilai siapa yang berhak dan kesalah pahaman orang tua ketika anak nya tidak kebagian untuk menerima bantuan KIP ini.
+Dari sudut pandang teori sistem informasi, penggunaan platform yang saling terhubung dan berbasis daring dapat meningkatkan kinerja, kebenaran data, serta kemudahan pengaksesan melalui proses otomatis dan pemeriksaan otomatis (seperti yang dibahas oleh Laudon & Laudon pada 2020). Beberapa studi sebelumnya yang menerapkan teknologi jaringan saraf buatan untuk mengevaluasi kelayakan penerima KIP menemukan bahwa pengelolaan data yang rapi bisa mencapai tingkat ketepatan hingga 98% (seperti dalam penelitian Rizkya dan tim pada 2025). Selain itu, ulasan tentang Sistem Informasi PIP Madrasah (SIPMA) menunjukkan bahwa adopsi alat digital dapat mempercepat verifikasi data dan mengurangi ketergantungan pada intervensi manual. (menurut kementerian Agama, 2023).
+[sumber:https://pipmadrasah.kemenag.go.id/]
+Dengan semakin mendesaknya peralihan ke teknologi digital di dunia pendidikan, terutama untuk memastikan pembagian bantuan KIP yang lebih adil di Madrasah Ibtidaiyah, maka diperlukan solusi berupa sistem pengelolaan data siswa calon penerima yang beroperasi secara online, mudah digunakan, dan terhubung langsung dengan SIPMA. Sistem ini sebaiknya tidak hanya menyederhanakan pengumpulan dan pengecekan data secara otomatis, tapi juga menyediakan fitur laporan yang membantu dalam membuat keputusan berdasarkan fakta yang akurat.
+Karena itulah, penelitian ini difokuskan pada pembuatan, pengembangan, dan pengujian aplikasi web SIPMA yang handal, yang mampu menangani data siswa calon penerima KIP dengan lebih baik, meningkatkan keakuratan dalam penilaian kelayakan, serta mempercepat tugas-tugas administratif di Madrasah Ibtidaiyah.
+Ruang Lingkup Kerja Praktik
+Berdasarkan konteks yang sudah dibahas, masalah dalam penelitian ini bisa diringkas sebagai berikut:
+Apa aitu Sistem Informasi ?
+Apa itu Sistem Informasi PIP Madraasah (SIPMA) ?
+Bagaimana cara kerja SIPMA untuk mendapatkan output siswa penerima Kartu Indonesia Pintar?  
+Metode Pengambilan data
+
+
+Waktu dan tempat Pelaksanaan
+
+Tujuan dan Manfaat Kerja Praktik
+Tujuan Kerja Praktik 
+Memeriksa pengaturan data siswa calon penerima KIP yang telah diterapkan di Madrasah Ibtidaiyah Madarikul Huda
+Menentukan faktor-faktor yang memengaruhi kelancaran, ketepatan, dan keterbukaan dalam penanganan data KIP melalui pemeriksaan mendalam terhadap informasi nyata dan tanggapan dari pengguna.
+Menyampaikan usulan perbaikan sistem berdasarkan hasil pemeriksaan, termasuk rencana penerapan teknologi web yang bisa memperbaiki pengumpulan data otomatis.
+Manfaat Kerja Praktik
+Manfaat untuk Penulis : Memberikan pengetahuan baru kepada mahasiswa mengenai cara penginputan data dalam mengelola KIP
+Manfaat untuk Madrasah Ibtidaiyah Madarikul Huda: Menunjukkan titik lemah sistem saat ini, memberikan saran perbaikan, dan meningkatkan keterbukaan penanganan KIP agar beban kerja berkurang dan kebingungan bisa di minimalkan.
+Manfaat Perguruan tinggi: Berkontribusi pada perkembangan teori sistem informasi di bidang pendidikan Islam, terutama dalam menganalisis kelemahan metode manual dan peluang penggabungan teknologi digital untuk membuat data lebih efisien.
+Batasan – Batasan
+Batasan masalah dalam penelitian ini meliputi:
+Penelitian kerja praktik ini hanya tertuju untuk mengetahui bagaimana cara kerja aplikasi berbasis web SIPMA melalui wawancara dan observasi di tempat kerja
+Penelitian ini hanya fokus pada pemeriksaan pengaturan data siswa calon penerima KIP di Madrasah Ibtidaiyah Madarikul Huda saja, tanpa melibatkan madrasah ibtidaiyah lain atau tingkat pendidikan yang berbeda.
+Pemeriksaan dibatasi pada bagian proses pengumpulan data manual, verifikasi, dan pelaporan, dengan kemungkinan penggabungan ke SIPMA, tanpa membuat sistem baru secara menyeluruh.
+Pengumpulan informasi dilakukan lewat pengamatan, wawancara, dan survei di Madrasah Ibtidaiyah Madarikul Huda, dengan asumsi bisa mengakses responden utama seperti guru dan staf admin, tanpa memperhitungkan perbedaan luar seperti kondisi infrastruktur daerah yang sulit.
+Sistematika Penulisan
+Sistematika penulisan penelitian ini disusun sebagai berikut:
+BAB I PENDAHULUAN
+ Berisi konteks masalah yang meliputi latar belakang, ruang lingkup kegiatan, metode pengambilan data, waktu dan tempat pelaksanaan, tujuan dan manfaat kerja praktik, Batasan Batasan dalam kerja praktik dan sistematika penulisan.
+BAB II LANDASAN TEORI
+ Berisi analisis yang relevan dengan materi kerja praktek yaitu tentang “analisis sistem penggunaan aplikasi web SIPMA dalam pengolahan data siswa calon penerima KIP di Madrasah Ibtidaiyah Madarikul Huda Cimaung” berbagai teori yang berisi sistem informasi, gagasan tentang KIP dan SIPMA, penelitian terkait pemeriksaan pengaturan mengenai kekurangan cara manual dan potensi teknologi digital.
+BAB III TINJAUAN UMUM PERUSAHAAN  
+Berisi analisis tentang Instansi Tempat kerja praktik berupa : gambaran umum instansi, sejarah instansi, struktur organisasi instansi dan gambaran umum lainnya.
+BAB IV PELAKSANAAN KERJA PRAKTIK 
+Berisi tentang pelaksanaan kegiatan yang telah di lakukan di instansi selama kerja praktik yang menampilkan hasil dari kegiatan kerja praktik
+BAB V KESIMPULAN DAN SARAN 
+Merangkum poin utama temuan, dampak dari pemeriksaan, plus rekomendasi untuk menerapkan perbaikan sistem di Madrasah Ibtidaiyah Madarikul Huda dan madrasah sejenis.
+DAFTAR PUSTAKA
+Memuat semua sumber referensi yang di gunakan dalam penulisan laporan kerja praktik
+LAMPIRAN – LAMPIRAN
+Memuat semua dokumen atau bahan penunjang penulisan kerja praktik yang di anggap terlalu mengganggu jika di masukkin dalam teks isi kerja praktik. Lampiran berupa : listing program, surat – surat ( surat pengantar kerja praktik, surat bimbingan, dan absensi ), form nilai.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+BAB II
+LANDASAN TEORI
+
+2.1 Konsep Sistem Informasi
+
+2.1.1 Pengertian Analisis 
+2.1.2 Pengertian Sistem Informasi
+2.1.3 Pengertian Sistem Informasi PIP Madrasah
+2.3 Program Kartu Indonesia Pintar (KIP)
+2.4 Pengelolaan Data Siswa
+2.5 Studi Terkait dan Kerangka Pemikiran
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+BAB III
+TINJAUAN UMUM MADRASAH
+
+
+3.1 Sejarah dan Profil Madrasah Ibtidaiyah Madarikul Huda
+3.2 Struktur Organisasi Madrasah
+3.3 Fungsi dan Peranan Madrasah dalam Program KIP
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+BAB IV
+PELAKSANAAN KERJA PRAKTIK
+
+4.1 Deskripsi Lingkungan Kerja Praktek
+4.2 Uraian Tugas dan Aktivitas Selama Kerja Praktek
+4.3 Dokumentasi Proses Pengelolaan Data Siswa untuk pencairan KIP
+4.4 Masalah dan Kendala yang Dihadapi
+4.5 Upaya Penyelesaian atau Solusi yang Diterapkan
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+BAB V
+PENUTUP
+5.1 Kesimpulan
+5.2 Saran
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+DAFTAR PUSTAKA
+
+Kementerian Pendidikan dan Kebudayaan. (2022). Laporan Program Indonesia Pintar (PIP). Diakses dari https://pip.kemendikbud.go.id/laporan/.
+Laudon, K. C., & Laudon, J. P. (2020). Management Information Systems: Managing the Digital Firm (16th ed.). 
+Kementerian Agama. (2023). Panduan Sistem Informasi PIP Madrasah (SIPMA). https://pipmadrasah.kemenag.go.id/. 
+Alavi, M., & Leidner, D. E. (2001). Research Commentary: Technology-Mediated Learning—A Call for Greater Depth and Breadth of Research. Information Systems Research, 12(1), 1-10.
+Kementerian Pendidikan dan Kebudayaan. (2021). Pedoman Implementasi Kartu Indonesia Pintar (KIP). Jakarta: Kemdikbud.
+Suryadi, A., & Hidayat, R. (2019). Pengembangan Sistem Informasi untuk Pengelolaan Data Siswa di Sekolah Dasar. Jurnal Pendidikan Teknologi Informasi, 7(2), 112-125. 
+Wahyuni, S., et al. (2020). Efektivitas Sistem Digital dalam Distribusi Bantuan Pendidikan: Studi Kasus Program KIP. Jurnal Administrasi Pendidikan, 14(3), 78-92. 
+Nugroho, B. A. (2022). Integrasi Teknologi Web dalam Sistem Pendidikan Islam: Tantangan dan Peluang. Jurnal Pendidikan Islam, 11(1), 33-48.
+Pratama, D., & Sari, R. P. (2023). Analisis Efisiensi Pengelolaan Data Menggunakan Platform Berbasis Web di Madrasah. Prosiding Seminar Nasional Teknologi Informasi, 5(1), 200-215.
+Hevner, A. R., et al. (2004). Design Science in Information Systems Research. MIS Quarterly, 28(1), 75-105. 
+Kementerian Agama. (2024). Laporan Implementasi SIPMA di Madrasah Ibtidaiyah. https://kemenag.go.id/.
+Sari, R. M., & Wibowo, A. (2021). Analisis Sistem Pengelolaan Data Pendidikan di Sekolah Dasar: Tantangan dan Solusi. Jurnal Teknologi Pendidikan, 10(2), 55-70.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+LAMPIRAN – LAMPIRAN 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
